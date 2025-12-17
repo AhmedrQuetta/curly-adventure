@@ -1,0 +1,19 @@
+{
+  "name": "project-code",
+  "version": "1.0.0",
+  "description": "Dialogflow AI Assitant with Google spreadsheet",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.22.1",
+    "google-spreadsheet": "^3.3.0"
+  },
+  "keywords": []
+}
